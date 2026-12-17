@@ -187,6 +187,16 @@ p{
   height: 4.5rem;
   align-items: center;
 }
+#terminoDePagina{
+  position: relative;
+  bottom: 0;
+  width: 100%;
+  height: 50px;
+  background-color: #031C30;
+  color: #f4e9cd;
+  text-align: center;
+  padding-top: 15px;
+}
 
 
 
