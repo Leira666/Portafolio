@@ -196,8 +196,8 @@ p{
 
 .contenedorCuatro{
   width: 45rem;
-  height: 35rem;
-  margin: 1rem 2rem 1rem 2rem;
+  height: 45rem;
+  margin: 2rem;
   align-items: center;
   justify-content:space-evenly;
   text-align:center;
@@ -210,6 +210,8 @@ p{
   border-radius: 1rem;
   background-color: #031C30;
   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+  border-bottom: 1px solid #0A3A54;
+  font-size: 1.5rem;
 }
 
 .contenedorCinco{
@@ -222,10 +224,19 @@ p{
 }
 
 #tamanioIcon{
-  width: 4.5rem;
-  height: 4.5rem;
+  width: 2rem;
+  height: 2rem;
   align-items: center;
+  justify-content:space-evenly;
 }
+
+#menuFooter{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 10px;
+}
+
 #terminoDePagina{
   position: relative;
   bottom: 0;
