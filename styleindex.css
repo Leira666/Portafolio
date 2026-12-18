@@ -205,13 +205,22 @@ p{
 }
 
 #muestraProyectos ul li {
+  width: 100rem;
+  height: 50rem;
   margin: 1rem;
   padding: 1rem;
   border-radius: 1rem;
   background-color: #031C30;
   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
   border-bottom: 1px solid #0A3A54;
-  font-size: 1rem;
+  font-size: 1.5rem;
+  align-items:center;
+  justify-content: center;
+  text-align:center;
+}
+
+#muestraProyectos ul li h1 {
+  font-size: 2rem;
 }
 
 .contenedorCinco{
