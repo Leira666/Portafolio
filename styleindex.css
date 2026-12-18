@@ -210,6 +210,24 @@ p{
   z-index: 10;
   font-size: 1rem;
 }
+.contenedorCinco{
+  width:auto;
+  height:40rem;
+  margin: 1rem 0rem 1rem 2rem;
+  align-items: center;
+  justify-content:space-evenly;
+  text-align:center;
+  
+
+}
+.iconosRedes{
+  width: 3rem;
+  height: 3rem;
+  margin: 0px 10px;
+  align-items: center;
+  padding-right: 10px;
+} 
+
 
 
 
