@@ -17,7 +17,6 @@ ul{
   outline: none;
   color: #F5F5F0;
   display: flex;
-  justify-content: flex-end;
   align-items: center;
 }
 li {
@@ -202,6 +201,10 @@ p{
   justify-content:space-evenly;
   text-align:center;
   border-radius: 1rem;
+}
+
+#muestraProyectos ul{
+  justify-content: center;  
 }
 
 #muestraProyectos ul li {
