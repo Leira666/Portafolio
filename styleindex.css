@@ -163,6 +163,18 @@ p{
   justify-content: space-between;
   align-items: flex-start;
 }
+
+.efectoParaSeleccionar{
+  text-decoration: none;
+  background-image: linear-gradient(to right, #D4AF37, #F5D76E);
+  background-repeat: no-repeat;
+  background-position: 50% 100%;
+  background-size: 5rem 0.2rem;
+  padding-bottom: 0.4rem;
+  align-items: center; 
+  justify-content: center;
+}
+
 .contenedorDos{
   width:45rem ;
   height: 35rem;
@@ -223,18 +235,15 @@ p{
   font-size: 2rem;
 }
 
-.contenedorCinco{
-  width:auto;
-  height:auto;
-  margin: 1rem 2rem 1rem 2rem;
+#verCodigo{
+  margin:1rem;
   align-items: center;
-  justify-content:space-evenly;
-  text-align:center;
+  justify-content: center;
 }
 
 #tamanioIcon{
-  width: 2rem;
-  height: 2rem;
+  width: 4rem;
+  height: 4rem;
   align-items: center;
   justify-content:space-evenly;
 }
@@ -268,8 +277,79 @@ p{
   padding-right: 10px;
 } 
 
+/*Apartir de esta linea la edicion se realizara para la carpeta proyectos*/
 
+.saludoProyectos{
+  width:55rem;
+  height:15rem;
+  padding: 1rem;
+  margin:5rem 0rem 5rem 33rem;
+  border-radius: 1.5rem;
+  align-items:center;
+  align-content: center;
+  text-align: center;
+}
 
+.contenedorCinco{
+  width:116rem;
+  height:50rem;
+  margin: 1rem 2rem 1rem 2rem;
+  align-items: center;
+  justify-content:space-evenly;
+  font-size: 1.5rem;
+  border-radius: 1.5rem;
+}
 
+.contenedorCinco h2{
+  font-size: 2rem;
+  text-align: left;
+  margin: 1rem 0rem 1rem 2rem;
+  padding: 1rem;
+}
 
+.proyectosInformacion{
+  width: 25rem;
+  height: 25rem;
+  margin: 1rem 10rem 2rem 1rem;
+  align-items: center;
+  justify-content:space-evenly;
+  text-align:center;
+  border-radius: 1.5rem;
+  text-decoration-line: none;
+}
+.proyectosInformacionDos{
+  width: 36rem;
+  height: 25rem;
+  margin: 1rem 10rem 2rem 1rem;
+  align-items: center;
+  justify-content:space-evenly;
+  text-align:center;
+  border-radius: 1.5rem;
+  text-decoration-line: none;
+}
+.proyectosInformacion a{
+  z-index: 10;
+  position: relative;
+}
+
+.proyectosDescripcion{
+  width: 50rem;
+  height: 15rem;
+  margin: 1rem 10rem 2rem 10rem;
+  align-items: center;
+  justify-content:space-evenly;
+  text-align:center;
+  border-radius: 1.5rem;
+  text-decoration-line: none;
+}
+.proyectosDescripcionDos{
+  width: 50rem;
+  height: 15rem;
+  margin: 1rem 15rem 2rem 5rem;
+  align-items: center;
+  justify-content:space-evenly;
+  text-align:center;
+  border-radius: 1.5rem;
+  text-decoration-line: none;
+}
 
